@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حجز رقم - عيادة الأستاذ الدكتور عدنان حنظل</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="images/logo.svg" alt="شعار عيادة الأستاذ الدكتور عدنان حنظل لطب الأطفال" width="48" height="48">
+        <span>أ.د. عدنان حنظل</span>
+      </a>
+      <button id="menu-btn" class="menu-btn" aria-label="فتح القائمة">☰</button>
+      <nav id="main-nav" class="main-nav">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="booking.html" class="active">حجز رقم</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <h1>حجز رقم</h1>
+      </div>
+    </section>
+
+    <section class="booking">
+      <div class="container">
+        <p id="queue-status" class="queue-status">جارٍ تحميل حالة الحجز...</p>
+      </div>
+      <div class="container booking-inner">
+
+        <form id="booking-form" class="contact-form" novalidate>
+          <label for="b-name">الاسم</label>
+          <input type="text" id="b-name" name="name">
+
+          <label for="b-phone">رقم الهاتف</label>
+          <input type="tel" id="b-phone" name="phone" dir="ltr">
+
+          <label for="b-type">نوع الزيارة</label>
+          <select id="b-type" name="type">
+            <option value="">اختر نوع الزيارة</option>
+            <option value="new">كشف جديد</option>
+            <option value="followup">مراجعة دورية</option>
+          </select>
+
+          <button type="submit" id="b-submit" class="btn">احجز رقمي</button>
+          <p id="booking-msg" class="form-msg"></p>
+        </form>
+
+        <div id="booking-result" class="booking-result" hidden>
+          <h2>تم الحجز بنجاح</h2>
+          <p>رقمك هو:</p>
+          <p id="ticket-number" class="ticket-number"></p>
+          <p id="ticket-type"></p>
+          <p class="notice-important"><strong>تنويه هام:</strong> نود أن نلفت عنايتكم إلى أنه قد يتم تقديم بعض الحالات الطارئة عن الدور المحدد. وفي حال فاتكم رقم الحجز لأي ظرف، يرجى إبلاغ موظف الاستقبال ليتم إدراجكم في أقرب وقت متاح. دمتم سالمين إن شاء الله.</p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>مجمع التاج، الطابق الثاني، شارع ستين</p>
+      <p>&copy; 2026 عيادة الأستاذ الدكتور عدنان حنظل لطب الأطفال</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
